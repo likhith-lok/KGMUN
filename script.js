@@ -1,5 +1,6 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
+const navDropdowns = document.querySelectorAll(".nav-dropdown");
 const progressBar = document.querySelector(".scroll-progress");
 const yearLabel = document.querySelector("#current-year");
 
@@ -20,9 +21,24 @@ if (menuToggle && navLinks) {
       menuToggle.setAttribute("aria-expanded", "false");
       menuToggle.setAttribute("aria-label", "Open navigation menu");
       navLinks.classList.remove("is-open");
+      navDropdowns.forEach((dropdown) => {
+        dropdown.open = false;
+      });
     });
   });
 }
+
+navDropdowns.forEach((dropdown) => {
+  dropdown.addEventListener("toggle", () => {
+    if (dropdown.open) {
+      navDropdowns.forEach((otherDropdown) => {
+        if (otherDropdown !== dropdown) {
+          otherDropdown.open = false;
+        }
+      });
+    }
+  });
+});
 
 const updateScrollProgress = () => {
   const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
