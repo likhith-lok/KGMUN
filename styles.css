@@ -69,7 +69,7 @@ a:focus-visible, button:focus-visible {
   position: fixed;
   z-index: 20;
   inset: 0 auto auto 0;
-  height: 2px;
+  height: 5px;
   width: 0;
   background: linear-gradient(90deg, var(--red), var(--red-bright));
 }
@@ -116,14 +116,14 @@ a:focus-visible, button:focus-visible {
 .hero {
   position: relative;
   overflow: hidden;
-  min-height: 790px;
-  padding-top: 96px;
+  min-height: 900px;
+  padding: 280px 0 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  align-items: center;
+  align-items: start;
   gap: 30px;
 }
-.hero-date { position: absolute; z-index: 0; top: 86px; left: 1%; color: transparent; font-size: clamp(70px, 8vw, 108px); font-weight: 900; letter-spacing: .075em; line-height: 1; white-space: nowrap; -webkit-text-stroke: 1px rgba(201,167,107,.31); pointer-events: none; }
+.hero-date { position: absolute; z-index: 0; top: 105px; left: 1%; color: transparent; font-size: clamp(84px, 11vw, 176px); font-weight: 900; letter-spacing: .075em; line-height: 1; white-space: nowrap; -webkit-text-stroke: 1px rgba(201,167,107,.31); pointer-events: none; }
 .hero-copy { position: relative; z-index: 0; max-width: 650px; padding: 0; }
 .eyebrow, .section-label, .crest-label, .crest-caption, .floating-stamp {
   font-size: 15px;
@@ -131,7 +131,7 @@ a:focus-visible, button:focus-visible {
   text-transform: uppercase;
 }
 
-.eyebrow { color: var(--gold); display: flex; align-items: center; gap: 12px; margin: 0 0 25px; }
+.eyebrow { color: var(--gold); display: flex; align-items: center; gap: 12px; margin: 0 0 44px; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; letter-spacing: -.045em; }
 h1 { margin-bottom: 25px; font-size: clamp(56px, 6.8vw, 88px); line-height: 1.04; }
@@ -154,6 +154,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
 .orbit-two { width: 500px; height: 325px; border-color: rgba(255,255,255,.08); transform: rotate(35deg); }
 .floating-stamp { position: absolute; z-index: 2; padding: 11px 14px; background: var(--surface-raised); border: 1px solid var(--line); color: #d3cdc4; }
 .stamp-top { top: 92px; right: 3px; transform: rotate(7deg); }
+.stamp-bottom { bottom: 82px; left: 3px; transform: rotate(-7deg); }
 .art-spark { position: absolute; top: 112px; left: 35px; color: var(--gold); font-size: 25px; animation: turn 15s linear infinite; }
 .section-label { display: flex; align-items: center; gap: 8px; color: #aaa39c; font-size: 16px; letter-spacing: .12em; }
 .participate-heading { justify-content: center; margin: 0 0 42px; color: var(--red-bright); font-size: clamp(28px, 4vw, 35px); }
@@ -247,7 +248,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
 @media (max-width: 1024px) {
   .hero {
     min-height: unset;
-    padding: 190px 0 80px;
+    padding: 250px 0 80px;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -255,7 +256,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
   }
   .hero-copy { width: 100%; }
   .hero-art { width: min(100%, 600px); min-height: 440px; align-self: center; }
-  .hero-date { top: 96px; font-size: clamp(50px, 8vw, 80px); }
+  .hero-date { top: 100px; font-size: clamp(70px, 10vw, 100px); }
 }
 
 @media (max-width: 680px) {
@@ -273,8 +274,8 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
   .nav-links { position: absolute; top: 76px; left: 0; right: 0; display: none; padding: 16px 20px 20px; flex-direction: column; align-items: stretch; gap: 9px; background: var(--header-gray); border-bottom: 1px solid rgba(255,255,255,.2); }
   .nav-links.is-open { display: flex; }
   .header-button { width: 100%; min-height: 52px; justify-content: flex-start; padding-inline: 16px; font-size: 14px; }
-  .hero { padding: 158px 0 88px; gap: 16px; }
-  .hero-date { top: 82px; left: 0; font-size: clamp(36px, 11vw, 62px); letter-spacing: .025em; -webkit-text-stroke-width: .8px; }
+  .hero { padding: 195px 0 88px; gap: 16px; }
+  .hero-date { top: 85px; left: 0; font-size: clamp(44px, 13vw, 68px); letter-spacing: .025em; -webkit-text-stroke-width: .8px; }
   .hero-copy { padding: 0; }
   h1 { font-size: clamp(42px, 11vw, 68px); }
   .hero-description { font-size: 16px; }
@@ -283,6 +284,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
   .orbit-one { width: min(300px, calc(100vw - 70px)); height: 170px; }
   .orbit-two { width: min(260px, calc(100vw - 70px)); height: 160px; }
   .stamp-top { top: 58px; right: 4px; }
+  .stamp-bottom { bottom: 48px; left: 4px; }
   .art-spark { top: 58px; left: 15px; }
   h2 { font-size: clamp(37px, 10vw, 49px); }
   .committee-page-grid { grid-template-columns: 1fr; }
