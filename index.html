@@ -13,7 +13,19 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas class="particle-background" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-fill"></span>
+    <span class="scroll-progress-chain">
+      <span class="chain-anchor"></span>
+      <span class="chain-pendant">
+        <span class="chain-link"></span>
+        <span class="chain-link"></span>
+        <span class="chain-snowflake" aria-hidden="true">❄</span>
+      </span>
+    </span>
+  </div>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header" id="top">
     <nav class="navigation page-width" aria-label="Main navigation">
@@ -145,7 +157,7 @@
     <div class="page-width footer-bottom">
       <span>© <span class="current-year">2027</span> KGMUN</span>
       <span>Model United Nations · Kolding</span>
-      <a href="mailto:kgmun@edu.kolding-gym.dk">kgmun@edu.kolding-gym.dk</a>
+      <span class="easter-egg">temperlit</span>
     </div>
   </footer>
 </body>
