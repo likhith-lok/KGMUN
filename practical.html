@@ -39,7 +39,7 @@
         <a class="header-button nav-link" href="index.html#about">ABOUT</a>
         <a class="header-button nav-link" href="committees.html">COMMITTEES</a>
         <div class="nav-item">
-          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="participants-dropdown">PARTICIPANTS <span aria-hidden="true">⌄</span></button>
+          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="participants-dropdown">PARTICIPANTS <span class="dropdown-chevron" aria-hidden="true"></span></button>
           <div class="nav-dropdown-menu" id="participants-dropdown">
             <a href="what-is-mun.html">What is MUN?</a>
             <a href="index.html#roles">Roles</a>
@@ -48,7 +48,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="practical-dropdown">PRACTICAL <span aria-hidden="true">⌄</span></button>
+          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="practical-dropdown">PRACTICAL <span class="dropdown-chevron" aria-hidden="true"></span></button>
           <div class="nav-dropdown-menu" id="practical-dropdown">
             <a href="practical.html#arrival">Arrival</a>
             <a href="practical.html#accommodation">Accommodation</a>
@@ -64,35 +64,34 @@
   </header>
 
   <main class="practical-page" id="main-content" tabindex="-1">
-    <section class="arrival-hero" id="arrival" aria-labelledby="arrival-heading">
-      <div class="page-width arrival-content reveal">
-        <p class="eyebrow">Practical information</p>
-        <h1 class="arrival-heading touch-underline" id="arrival-heading">Arrival</h1>
+    <header class="page-width practical-heading reveal">
+      <p class="eyebrow">Kolding Gymnasium · KGMUN 2027</p>
+      <h1 id="practical-heading">PRACTICAL INFO</h1>
+    </header>
+    <div class="page-width practical-list">
+      <section class="practical-card reveal" id="arrival" aria-labelledby="arrival-heading">
+        <div class="section-label"><span>GETTING HERE</span></div>
+        <h2 id="arrival-heading">Arrival</h2>
         <p>KGMUN takes place at Kolding Gymnasium. The school is located at Skovvangen 10, 6000 Kolding. Further arrival details will be shared here.</p>
-      </div>
-    </section>
-
-    <section class="practical-details section-pad">
-      <div class="page-width practical-grid">
-        <section class="practical-card reveal" id="accommodation">
-          <div class="section-label"><span>STAYING IN KOLDING</span></div>
-          <h2>Accommodation</h2>
-          <p>Accommodation information will be shared here.</p>
-          <button class="practical-action" type="button" disabled>Accommodation form coming soon</button>
-        </section>
-        <section class="practical-card reveal" id="travel">
-          <div class="section-label"><span>GETTING AROUND</span></div>
-          <h2>Travel</h2>
-          <p>Travel and transportation details will be shared here.</p>
-        </section>
-        <section class="practical-card reveal" id="food-and-dining">
-          <div class="section-label"><span>DURING THE CONFERENCE</span></div>
-          <h2>Food and Dining</h2>
-          <p>Dining information will be shared here.</p>
-          <button class="practical-action" type="button" disabled>Food request form coming soon</button>
-        </section>
-      </div>
-    </section>
+      </section>
+      <section class="practical-card reveal" id="accommodation" aria-labelledby="accommodation-heading">
+        <div class="section-label"><span>STAYING IN KOLDING</span></div>
+        <h2 id="accommodation-heading">Accommodation</h2>
+        <p>Accommodation information will be shared here.</p>
+        <button class="practical-action" type="button" disabled>Accommodation form coming soon</button>
+      </section>
+      <section class="practical-card reveal" id="travel" aria-labelledby="travel-heading">
+        <div class="section-label"><span>GETTING AROUND</span></div>
+        <h2 id="travel-heading">Travel</h2>
+        <p>Travel and transportation details will be shared here.</p>
+      </section>
+      <section class="practical-card reveal" id="food-and-dining" aria-labelledby="food-and-dining-heading">
+        <div class="section-label"><span>DURING THE CONFERENCE</span></div>
+        <h2 id="food-and-dining-heading">Food and Dining</h2>
+        <p>Dining information will be shared here.</p>
+        <button class="practical-action" type="button" disabled>Food request form coming soon</button>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">

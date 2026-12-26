@@ -42,7 +42,7 @@
         <a class="header-button nav-link" href="index.html#about">ABOUT</a>
         <a class="header-button nav-link" href="committees.html">COMMITTEES</a>
         <div class="nav-item">
-          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="participants-dropdown">PARTICIPANTS <span aria-hidden="true">⌄</span></button>
+          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="participants-dropdown">PARTICIPANTS <span class="dropdown-chevron" aria-hidden="true"></span></button>
           <div class="nav-dropdown-menu" id="participants-dropdown">
             <a href="what-is-mun.html">What is MUN?</a>
             <a href="index.html#roles">Roles</a>
@@ -51,7 +51,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="practical-dropdown">PRACTICAL <span aria-hidden="true">⌄</span></button>
+          <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="practical-dropdown">PRACTICAL <span class="dropdown-chevron" aria-hidden="true"></span></button>
           <div class="nav-dropdown-menu" id="practical-dropdown">
             <a href="practical.html#arrival">Arrival</a>
             <a href="practical.html#accommodation">Accommodation</a>
@@ -111,12 +111,19 @@
 
     <section class="committees-preview section-pad">
       <div class="page-width committees-preview-content reveal">
-        <div>
+        <div class="committees-preview-heading">
           <div class="section-label"><span>THE CONFERENCE</span></div>
           <h2>Explore our <em>committees.</em></h2>
-          <p>Discover the committees and topics that will shape this year's discussions.</p>
+          <p>Committee names are placeholders for now.</p>
         </div>
-        <a class="committee-preview-link" href="committees.html">View all committees <span aria-hidden="true">→</span></a>
+        <ul class="committee-preview-grid" aria-label="Committee placeholders">
+          <li>Committee Name 01</li>
+          <li>Committee Name 02</li>
+          <li>Committee Name 03</li>
+          <li>Committee Name 04</li>
+          <li>Committee Name 05</li>
+        </ul>
+        <a class="committee-preview-link" href="committees.html">More details on the Committees page <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -127,25 +134,25 @@
         </h2>
         <div class="participate-grid">
           <article class="participate-card reveal" id="delegate">
-            <span class="card-number" aria-hidden="true">01</span>
             <h3>Delegate</h3>
             <p>Represent a country and negotiate solutions to global issues.</p>
           </article>
           <article class="participate-card reveal" id="chair">
-            <span class="card-number" aria-hidden="true">02</span>
             <h3>Chair</h3>
             <p>Guide committee debate and help delegates stay focused.</p>
           </article>
           <article class="participate-card reveal" id="media">
-            <span class="card-number" aria-hidden="true">03</span>
             <h3>Media</h3>
             <p>Share the stories and moments from the conference.</p>
           </article>
           <article class="participate-card reveal" id="press">
-            <span class="card-number" aria-hidden="true">04</span>
             <h3>Press</h3>
             <p>Document and report on the events and activities of the conference.</p>
           </article>
+        </div>
+        <div class="roles-apply reveal">
+          <p>Ready to take part?</p>
+          <button class="apply-mymun" type="button" disabled title="Application link coming soon">Apply on MyMUN</button>
         </div>
       </div>
     </section>
