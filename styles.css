@@ -9,6 +9,7 @@
   --red-bright: #f04449;
   --gold: #c9a76b;
   --line: rgba(255, 255, 255, .13);
+  --hero-background: radial-gradient(ellipse 82% 100% at 100% 20%, rgba(129,18,24,.34) 0%, rgba(86,13,20,.17) 48%, rgba(9,9,9,0) 82%), linear-gradient(90deg, rgba(9,9,9,.84) 0%, rgba(9,9,9,.84) 38%, rgba(13,9,10,.84) 100%);
   --light-tint: transparent;
   --header-gray: transparent;
   --card-gray: transparent;
@@ -217,7 +218,7 @@ a:focus-visible, button:focus-visible {
 
 .menu-toggle { display: none; }
 
-.hero-backdrop { position: relative; overflow: hidden; background: radial-gradient(ellipse 82% 100% at 100% 20%, rgba(129,18,24,.34) 0%, rgba(86,13,20,.17) 48%, rgba(9,9,9,0) 82%), linear-gradient(90deg, rgba(9,9,9,.84) 0%, rgba(9,9,9,.84) 38%, rgba(13,9,10,.84) 100%); }
+.hero-backdrop { position: relative; overflow: hidden; background: var(--hero-background); }
 .hero {
   position: relative;
   overflow: hidden;
@@ -269,7 +270,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
 .about-heading h2 em, .committees-preview h2 em { color: var(--red-bright); font-style: normal; }
 .about-copy { color: #c9c3bd; font-size: 16px; line-height: 1.8; }
 .about-copy p:last-child { margin-bottom: 0; }
-.committees-preview { background: transparent; }
+.committees-preview { background: var(--hero-background); }
 .committees-preview-content { display: block; }
 .committees-preview-heading { max-width: 760px; }
 .committees-preview .section-label { margin-bottom: 22px; }
@@ -350,7 +351,7 @@ h1 em, h2 em { color: var(--red-bright); font-style: normal; }
 .practical-action { margin-top: auto; padding: 12px 15px; border: 1px solid rgba(201,167,107,.4); background: rgba(201,167,107,.06); color: #d6c6a9; font: inherit; font-size: 12px; letter-spacing: .03em; }
 .practical-action:disabled { cursor: not-allowed; opacity: .7; }
 
-.contact-section { background: transparent; color: var(--white); }
+.contact-section { background: var(--hero-background); color: var(--white); }
 .site-footer { background: transparent; border-top: 1px solid rgba(255,255,255,.1); }
 .footer-directory { display: grid; grid-template-columns: 1fr 1.15fr 1.1fr 1.5fr; gap: clamp(20px, 4vw, 58px); padding-block: 58px 48px; }
 .footer-column h2 { margin-bottom: 17px; color: var(--red-bright); font-family: "DM Sans", "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .13em; }
