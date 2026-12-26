@@ -9,7 +9,7 @@
   --red-bright: #f04449;
   --gold: #c9a76b;
   --line: rgba(255, 255, 255, .13);
-  --hero-background: radial-gradient(ellipse 82% 100% at 100% 20%, rgba(129,18,24,.34) 0%, rgba(86,13,20,.17) 48%, rgba(9,9,9,0) 82%), linear-gradient(90deg, rgba(9,9,9,.84) 0%, rgba(9,9,9,.84) 38%, rgba(13,9,10,.84) 100%);
+  --hero-background: rgba(9,9,9,.84);
   --light-tint: transparent;
   --header-gray: transparent;
   --card-gray: transparent;
@@ -152,7 +152,7 @@ a:focus-visible, button:focus-visible {
   text-align: center;
 }
 
-.site-header { position: absolute; z-index: 10; inset: 0 0 auto; background: var(--header-gray); }
+.site-header { position: fixed; z-index: 10; inset: 0 0 auto; background: rgba(9,9,9,.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .navigation { height: 96px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.2); }
 .brand { display: inline-flex; align-items: center; gap: 11px; animation: header-entry .55s ease-out both; }
 .brand-mark { width: 50px; height: 50px; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: #fff; transition: transform .35s ease, box-shadow .35s ease; }
