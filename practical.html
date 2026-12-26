@@ -41,10 +41,10 @@
         <div class="nav-item">
           <button class="header-button nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="participants-dropdown">PARTICIPANTS <span aria-hidden="true">⌄</span></button>
           <div class="nav-dropdown-menu" id="participants-dropdown">
-            <a href="participants.html#what-is-mun">What is MUN?</a>
+            <a href="what-is-mun.html">What is MUN?</a>
             <a href="index.html#roles">Roles</a>
-            <a href="participants.html#rules-of-procedure">Rules of Procedure</a>
-            <a href="participants.html#schedule">Schedule</a>
+            <a href="rules-of-procedure.pdf">Rules of Procedure</a>
+            <a href="schedule.html">Schedule</a>
           </div>
         </div>
         <div class="nav-item">
@@ -52,7 +52,7 @@
           <div class="nav-dropdown-menu" id="practical-dropdown">
             <a href="practical.html#arrival">Arrival</a>
             <a href="practical.html#accommodation">Accommodation</a>
-            <a href="practical.html#transportation">Transportation</a>
+            <a href="practical.html#travel">Travel</a>
             <a href="practical.html#food-and-dining">Food and Dining</a>
           </div>
         </div>
@@ -63,36 +63,36 @@
     </nav>
   </header>
 
-  <main class="information-page" id="main-content" tabindex="-1">
-    <div class="page-width">
-      <header class="information-heading reveal">
-        <div class="section-label"><span>PRACTICAL</span></div>
-        <h1>Practical<br><em>information.</em></h1>
-        <p>Plan your visit to KGMUN. More details will be added soon.</p>
-      </header>
-      <div class="information-grid">
-        <section class="information-card reveal" id="arrival">
-          <span class="committee-page-kicker">Getting here</span>
-          <h2>Arrival</h2>
-          <p>Arrival information will be shared here.</p>
-        </section>
-        <section class="information-card reveal" id="accommodation">
-          <span class="committee-page-kicker">Staying in Kolding</span>
+  <main class="practical-page" id="main-content" tabindex="-1">
+    <section class="arrival-hero" id="arrival" aria-labelledby="arrival-heading">
+      <div class="page-width arrival-content reveal">
+        <p class="eyebrow">Practical information</p>
+        <h1 class="arrival-heading touch-underline" id="arrival-heading">Arrival</h1>
+        <p>KGMUN takes place at Kolding Gymnasium. The school is located at Skovvangen 10, 6000 Kolding. Further arrival details will be shared here.</p>
+      </div>
+    </section>
+
+    <section class="practical-details section-pad">
+      <div class="page-width practical-grid">
+        <section class="practical-card reveal" id="accommodation">
+          <div class="section-label"><span>STAYING IN KOLDING</span></div>
           <h2>Accommodation</h2>
           <p>Accommodation information will be shared here.</p>
+          <button class="practical-action" type="button" disabled>Accommodation form coming soon</button>
         </section>
-        <section class="information-card reveal" id="transportation">
-          <span class="committee-page-kicker">Getting around</span>
-          <h2>Transportation</h2>
+        <section class="practical-card reveal" id="travel">
+          <div class="section-label"><span>GETTING AROUND</span></div>
+          <h2>Travel</h2>
           <p>Travel and transportation details will be shared here.</p>
         </section>
-        <section class="information-card reveal" id="food-and-dining">
-          <span class="committee-page-kicker">During the conference</span>
+        <section class="practical-card reveal" id="food-and-dining">
+          <div class="section-label"><span>DURING THE CONFERENCE</span></div>
           <h2>Food and Dining</h2>
           <p>Dining information will be shared here.</p>
+          <button class="practical-action" type="button" disabled>Food request form coming soon</button>
         </section>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -107,10 +107,10 @@
       </section>
       <section class="footer-column" aria-labelledby="footer-participants">
         <h2 id="footer-participants">PARTICIPANTS</h2>
-        <a href="participants.html#what-is-mun">What is MUN</a>
+        <a href="what-is-mun.html">What is MUN</a>
         <a href="index.html#roles">Roles Explained</a>
-        <a href="participants.html#rules-of-procedure">Rules of Procedure</a>
-        <a href="participants.html#schedule">Schedule</a>
+        <a href="rules-of-procedure.pdf">Rules of Procedure</a>
+        <a href="schedule.html">Schedule</a>
       </section>
       <section class="footer-column" aria-labelledby="footer-practical">
         <h2 id="footer-practical">PRACTICAL</h2>
@@ -124,6 +124,10 @@
       </section>
     </div>
     <div class="page-width footer-meta">
+      <a class="brand footer-brand" href="index.html" aria-label="KGMUN home">
+        <span class="brand-mark"><img src="KGMUN%20(1).png" alt=""></span>
+        <span class="brand-name">KG<span>MUN</span></span>
+      </a>
       <span>© <span class="current-year">2027</span> KGMUN</span>
       <span>Model United Nations · Kolding</span>
       <a href="#top">Back to top ↑</a>
