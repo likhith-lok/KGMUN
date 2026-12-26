@@ -150,6 +150,39 @@ document.querySelectorAll(".current-year").forEach((yearLabel) => {
   yearLabel.textContent = new Date().getFullYear();
 });
 
+const updateCurrentNavigation = () => {
+  const isCurrentLink = (link) => {
+    const target = new URL(link.href, window.location.href);
+    return target.pathname === window.location.pathname
+      && (!target.hash || target.hash === window.location.hash);
+  };
+
+  navLinks.querySelectorAll(".nav-link").forEach((link) => {
+    if (isCurrentLink(link)) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+
+  navLinks.querySelectorAll(".nav-item").forEach((item) => {
+    const toggle = item.querySelector(".nav-dropdown-toggle");
+    const hasCurrentLink = Array.from(item.querySelectorAll(".nav-dropdown-menu a"))
+      .some(isCurrentLink);
+
+    if (hasCurrentLink) {
+      toggle.setAttribute("aria-current", "page");
+    } else {
+      toggle.removeAttribute("aria-current");
+    }
+  });
+};
+
+if (navLinks) {
+  updateCurrentNavigation();
+  window.addEventListener("hashchange", updateCurrentNavigation);
+}
+
 if (menuToggle && navLinks) {
   const closeDropdowns = () => {
     dropdownToggles.forEach((toggle) => {

@@ -184,7 +184,10 @@ a:focus-visible, button:focus-visible {
   border-color: rgba(201,167,107,.48);
   background: rgba(201,167,107,.07);
 }
-.header-button[aria-current="page"] { border-color: var(--red); }
+.header-button[aria-current="page"],
+.header-button[aria-current="page"]:hover,
+.nav-dropdown-toggle[aria-expanded="true"],
+.nav-dropdown-toggle[aria-expanded="true"]:hover { border-color: var(--red); }
 .nav-dropdown-toggle { cursor: pointer; font-family: inherit; }
 .nav-item { position: relative; }
 .nav-dropdown-menu {
