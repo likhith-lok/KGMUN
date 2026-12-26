@@ -2,6 +2,7 @@ document.documentElement.classList.add("js-enabled");
 
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
+const dropdownToggles = Array.from(document.querySelectorAll(".nav-dropdown-toggle"));
 const progressFill = document.querySelector(".scroll-progress-fill");
 const progressChain = document.querySelector(".scroll-progress-chain");
 const chainPendant = document.querySelector(".chain-pendant");
@@ -150,11 +151,30 @@ document.querySelectorAll(".current-year").forEach((yearLabel) => {
 });
 
 if (menuToggle && navLinks) {
+  const closeDropdowns = () => {
+    dropdownToggles.forEach((toggle) => {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.closest(".nav-item").classList.remove("is-open");
+    });
+  };
+
   const closeMenu = () => {
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "Open navigation menu");
     navLinks.classList.remove("is-open");
+    closeDropdowns();
   };
+
+  dropdownToggles.forEach((toggle) => {
+    toggle.addEventListener("click", () => {
+      const shouldOpen = toggle.getAttribute("aria-expanded") !== "true";
+      closeDropdowns();
+      if (shouldOpen) {
+        toggle.setAttribute("aria-expanded", "true");
+        toggle.closest(".nav-item").classList.add("is-open");
+      }
+    });
+  });
 
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
@@ -171,10 +191,20 @@ if (menuToggle && navLinks) {
     link.addEventListener("click", closeMenu);
   });
 
+  document.addEventListener("click", (event) => {
+    if (!navLinks.contains(event.target)) closeDropdowns();
+  });
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-      closeMenu();
-      menuToggle.focus();
+    if (event.key === "Escape") {
+      const openDropdown = dropdownToggles.find((toggle) => toggle.getAttribute("aria-expanded") === "true");
+      if (openDropdown) {
+        closeDropdowns();
+        openDropdown.focus();
+      } else if (menuToggle.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        menuToggle.focus();
+      }
     }
   });
 
