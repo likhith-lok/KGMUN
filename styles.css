@@ -185,19 +185,8 @@ a:focus-visible, button:focus-visible {
   background: rgba(201,167,107,.07);
 }
 .header-button[aria-current="page"] { border-color: var(--red); }
-.nav-dropdown-toggle { gap: 5px; cursor: pointer; font-family: inherit; }
+.nav-dropdown-toggle { cursor: pointer; font-family: inherit; }
 .nav-item { position: relative; }
-.dropdown-chevron {
-  width: 7px;
-  height: 7px;
-  flex: 0 0 7px;
-  margin: -3px 1px 0 2px;
-  border-right: 1.5px solid var(--gold);
-  border-bottom: 1.5px solid var(--gold);
-  transform: rotate(45deg);
-  transition: transform .16s ease;
-}
-.nav-item.is-open .dropdown-chevron { transform: rotate(225deg); }
 .nav-dropdown-menu {
   position: absolute;
   z-index: 20;
